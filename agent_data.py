@@ -92,3 +92,7 @@ def send_report(message):
 # Đóng lệnh chạy Bot liên tục để lắng nghe tin nhắn từ cậu
 print("🚀 Agent đã kích hoạt thành công! Đang lắng nghe lệnh trên Telegram...")
 bot.infinity_polling()
+
+
+
+adu t làm được rồi hì hì
