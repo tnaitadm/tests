@@ -93,7 +93,4 @@ def send_report(message):
 print("🚀 Agent đã kích hoạt thành công! Đang lắng nghe lệnh trên Telegram...")
 bot.infinity_polling()
 
-
-
-adu t làm được rồi hì hì
-đèo mẹ đẳng cấp vai lin
+adu t lam duoc roi dang cao vai lin
